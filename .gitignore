@@ -26,7 +26,23 @@ venv/
 # Generated reports (user output)
 reports/
 
-# Local env / secrets
+# Local env / secrets — NEVER commit these
 .env
 .env.local
+*.local
 *.key
+*.pem
+*.token
+claude_desktop_config.json
+secrets.json
+
+# Logs
+*.log
+logs/
+
+# Generated charts & local scripts (may contain API keys)
+hpg_*.html
+hpg_*.py
+*_local.py
+start.bat
+*.csv
