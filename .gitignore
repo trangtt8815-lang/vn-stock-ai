@@ -30,3 +30,6 @@ reports/
 .env
 .env.local
 *.key
+
+# MCP config with real API keys (use .mcp.json.example as template)
+.mcp.json

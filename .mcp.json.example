@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "tavily-mcp@0.1.4"],
+      "env": {
+        "TAVILY_API_KEY": "YOUR_TAVILY_API_KEY_HERE"
+      }
+    },
+    "tradingview": {
+      "command": "node",
+      "args": [
+        "${HOME}/tradingview-mcp/src/server.js"
+      ]
+    },
+    "vnstock": {
+      "command": "python",
+      "args": ["-m", "vnstock_agent.server"],
+      "env": {
+        "VNSTOCK_API_KEY": "YOUR_VNSTOCK_API_KEY_HERE"
+      }
+    }
+  }
+}
